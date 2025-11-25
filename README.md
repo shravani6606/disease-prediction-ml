@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Disease Prediction Using Machine Learning
 
 This project is a simple Machine Learning web application that predicts a possible disease based on the symptoms selected by the user.  
@@ -15,3 +16,6 @@ The web app is built using **Streamlit**, and the model is trained using **Rando
 
 
 
+=======
+# disease-prediction-ml
+>>>>>>> 1ca92d6123ba1bb3c4805eb7fd44046067f18058
