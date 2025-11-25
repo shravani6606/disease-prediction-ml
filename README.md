@@ -1,21 +1,24 @@
-<<<<<<< HEAD
-# Disease Prediction Using Machine Learning
+# Disease Prediction using Machine Learning
 
-This project is a simple Machine Learning web application that predicts a possible disease based on the symptoms selected by the user.  
-The web app is built using **Streamlit**, and the model is trained using **Random Forest Classifier**.
+##  Live Demo
+Click below to open the working web application:
 
----
+👉 https://shravani6606-disease-prediction-ml-app-kflv00.streamlit.app/
 
+## About
+This is a Machine Learning–based Disease Prediction System built using:
+- Streamlit
+- Python
+- Scikit-learn
+- Pandas
 
-- User selects symptoms from checkboxes
-- Machine learning model predicts the most likely disease
-- Works in real-time on a webpage
-- Easy to run and deploy
+Users can select symptoms and the model predicts the most likely disease.
 
----
+##  Dataset
+The project uses a custom symptoms–disease dataset stored in:
+`symptoms_dataset.csv`
 
+##  Installation (For running locally)
+pip install -r requirements.txt
+streamlit run app.py
 
-
-=======
-# disease-prediction-ml
->>>>>>> 1ca92d6123ba1bb3c4805eb7fd44046067f18058
