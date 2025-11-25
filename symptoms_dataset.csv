@@ -1,0 +1,16 @@
+fever,cough,headache,fatigue,nausea,sore_throat,runny_nose,body_pain,diarrhea,chills,breath_shortness,loss_of_smell,loss_of_taste,skin_rash,red_eyes,vomiting,joint_pain,stomach_pain,chest_pain,dizziness,disease
+1,1,1,1,0,1,1,1,0,1,0,0,0,0,0,0,1,0,0,0,Flu
+1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,0,1,COVID-19
+0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Cold
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Migraine
+1,0,0,1,1,0,0,1,1,1,0,0,0,0,0,1,1,1,0,1,Dengue
+1,0,1,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,Typhoid
+0,0,1,0,1,0,0,1,1,0,0,0,0,1,0,1,0,1,0,1,Food Poisoning
+1,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,1,1,1,Malaria
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Sinusitis
+1,1,0,1,1,0,0,1,0,1,0,0,0,0,0,0,1,1,1,0,Pneumonia
+0,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Allergy
+1,1,0,0,0,1,1,1,0,0,1,0,0,0,0,0,1,0,1,0,Bronchitis
+0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0,1,0,1,Stomach Infection
+1,0,1,0,1,0,0,1,0,1,1,0,0,0,0,0,1,0,1,1,Chikungunya
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Anemia
